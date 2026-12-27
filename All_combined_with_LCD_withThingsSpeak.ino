@@ -1,3 +1,5 @@
+/*Download all the libraries like DHT sensor library (by Adafruit),LiquidCrystal I2C (typically Frank de Brabander's version),ThingSpeak (by MathWorks),Also need to download 
+bridge so that esp32 can connect to the arduino ide and it can transfer the code to the code.*/
 #include "DHT.h"
 #include <Wire.h>
 #include <LiquidCrystal_I2C.h>
@@ -5,10 +7,10 @@
 #include "ThingSpeak.h"
 
 // ================= Wi-Fi & ThingSpeak Settings =================
-const char* WIFI_SSID         = "TestESP";        // Must be 2.4 GHz Wi-Fi
+const char* WIFI_SSID         = "TestESP";        // Must be 2.4 GHz Wi-Fi/Wi-Fi_SSID -> Name of the Wi-Fi
 const char* WIFI_PASSWORD     = "12345678";
-unsigned long CHANNEL_ID      = 3628877;                 // Your ThingSpeak Channel ID (no quotes)
-const char* WRITE_API_KEY     = "UDI69VU14RXMVK1S";    // Your 16-character Write API Key
+unsigned long CHANNEL_ID      = ;                 // Your ThingSpeak Channel ID (no quotes)
+const char* WRITE_API_KEY     = "";    // Your 16-character Write API Key
 // ===============================================================
 
 
